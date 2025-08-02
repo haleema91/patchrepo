@@ -1,0 +1,19 @@
+From 5a17b157a0e4aafbe449314fe8c77ce7d33627c5 Mon Sep 17 00:00:00 2001
+From: haleema <cutebushra8@gmail.com>
+Date: Sat, 2 Aug 2025 16:12:39 +0530
+Subject: [PATCH] new line in demo
+
+---
+ demo.txt | 1 +
+ 1 file changed, 1 insertion(+)
+
+diff --git a/demo.txt b/demo.txt
+index 7edbe04..28af04d 100644
+--- a/demo.txt
++++ b/demo.txt
+@@ -1 +1,2 @@
+ demo on restore
++new line 
+-- 
+2.46.1.windows.1
+
